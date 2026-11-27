@@ -7,6 +7,18 @@ void afficherTabMots(char tab[N][Tmax]);
 void sauvegarderTabMots(char tab[N][Tmax],char nomFile[100]);
 void chargerTabMots(char tab[N][Tmax],char nomFile[100]);
 //Implémentation
+
+
+int menu(){
+	
+	int choix;
+	printf("1. Creer et sauvegarde une liste de mots\n");
+	printf("2. Charger et afficher une liste de mots\n");
+	scanf("%d",&choix);
+	
+}
+
+
 void saisirMots(char tab[N][Tmax]){
 	int i;
 	printf("saisir vos %d mots\n",N);
@@ -41,17 +53,14 @@ void sauvegarderTabMots(char tab[N][Tmax],char nomFile[100]){
 	}
 }
 void chargerTabMots(char tab[N][Tmax],char nomFile[100]){
-
+	FILE*fp;
+	
 
 
 
 
 
 }
-
-
-int chercherMot()
-
 int main(){
 	char tab[N][Tmax];
 	saisirMots(tab);
